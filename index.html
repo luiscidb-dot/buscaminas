@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buscaminas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>💣 Buscaminas</h1>
+
+    <div class="hud">
+      <div class="counter" id="mine-counter">010</div>
+      <button id="reset-btn" title="Reiniciar">🙂</button>
+      <div class="counter" id="timer">000</div>
+    </div>
+
+    <div class="difficulty">
+      <button data-level="easy" class="level-btn active">Fácil</button>
+      <button data-level="medium" class="level-btn">Medio</button>
+      <button data-level="hard" class="level-btn">Difícil</button>
+    </div>
+
+    <div id="board" class="board"></div>
+
+    <p class="hint">Clic izquierdo: revelar · Clic derecho: marcar bandera</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
